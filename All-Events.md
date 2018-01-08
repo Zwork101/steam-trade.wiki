@@ -27,8 +27,8 @@ Runs when a trade has changed it's state too declined
 ### trade_countered `(trade: TradeOffer)`
 Runs when a trade has changed it's state too countered
 *** 
-### trade_cancled `(trade: TradeOffer)`
-Runs when a trade has changed it's state too cancled
+### trade_canceled `(trade: TradeOffer)`
+Runs when a trade has changed it's state too canceled
 *** 
 ### trade_expired `(trade: TradeOffer)`
 Runs when a trade has changed it's state too expired
