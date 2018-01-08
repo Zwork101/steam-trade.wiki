@@ -1,0 +1,1 @@
+_This library was inspired by McKay's node-steam-tradeoffer-manager, and steampy_
